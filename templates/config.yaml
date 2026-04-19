@@ -1,0 +1,33 @@
+# Hermes Agent Configuration
+# 适用于扣子云端服务器 + Coze API
+
+model:
+  provider: "custom"
+  base_url: "https://integration.coze.cn/api/v3"
+  model: "auto"
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  max_memory_entries: 300
+
+display:
+  busy_input_mode: allow
+  tool_preview_length: 300
+  bell_on_complete: false
+  show_token_usage: true
+  streaming: true
+
+approvals:
+  mode: manual
+  timeout: 30
+
+security:
+  ssrf_protection: true
+  credential_redaction: true
+
+tts:
+  engine: edge
+  edge:
+    voice: zh-CN-XiaoxiaoNeural
+  auto_speak: false
